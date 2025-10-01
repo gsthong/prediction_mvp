@@ -1,0 +1,10 @@
+black
+ruff
+isort
+mypy
+pytest
+httpx
+pytest-asyncio
+pre-commit
+types-python-dateutil
+types-requests
